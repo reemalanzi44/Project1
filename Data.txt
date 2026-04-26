@@ -1,0 +1,7 @@
+Product,3908,Keyboard,150.0,15
+Electronics,8097,Laptop,4999.0,45,12
+Electronics,4096,Iphone15,3100.0,30,12
+Product,3098,Keyboard,120.0,34
+Product,5098,Gaming mouse,89.0,65
+Electronics,9087,Laptop,4999.0,30,12
+Electronics,4098,Iphone15,3299.0,23,12
